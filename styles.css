@@ -11,3 +11,8 @@ body {
   background-color: white;
   justify-content: space-between;
 }
+
+.imageDisplay {
+  max-width: 800px;
+  margin-inline: auto;
+}
