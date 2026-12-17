@@ -13,6 +13,7 @@ body {
 }
 
 .imageDisplay {
-  max-width: 800px;
-  margin-inline: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
 }
