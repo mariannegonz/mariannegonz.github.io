@@ -1,13 +1,11 @@
 body {
   background-color: powderblue;
-  Font-family: Verdana;
-}
-h1 {
+  font-family: Verdana;
   color: black;
+}
+
+.header {
   background-color: white;
   text-align: center;
-
-}
-p {
-  color: black;
+  font-size: 30px;
 }

@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css">
+    <title>Marianne's Portfolio</title>
+  </head>
+  <body>
+    <div class="header">
+      <h1> Marianne's Portfolio</h1>
+    </div>
+    <br>
+    <p>This is the beginning of a website to come. <strong>Stay tuned!</strong>
+  </body>
+</html>
