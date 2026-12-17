@@ -5,9 +5,7 @@ body {
 }
 
 .header {
-  position: sticky; 
-  width: 100%;
+  display: flex; 
   background-color: white;
-  text-align: center;
-  font-size: 30px;
+  justify-content: space-between;
 }
